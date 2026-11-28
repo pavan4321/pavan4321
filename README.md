@@ -17,7 +17,9 @@ every project here is a step toward building software at the highest level.
 **Game development:** Pygame · Godot · Unity  
 **Trading & data:** pandas · NumPy · Broker & exchange APIs  
 **Databases:** SQLite · PostgreSQL  
-**Tools & workflow:** Git & GitHub · VS Code · Jira · ALM · Claude (AI-assisted development)
+**Tools & workflow:** Git & GitHub · VS Code
+
+**Professional experience:** Python · C · Jira · ALM · VMware Aria · Hubstaff · Claude (AI-assisted development), used every day in my day job
 
 ## Featured projects
 
