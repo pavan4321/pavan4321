@@ -23,27 +23,18 @@ every project here is a step toward building software at the highest level.
 
 ### 🏠 HOMELAB: a trading bot built like real money is on the line
 Most trading bots are a script and a prayer. HOMELAB is the opposite: an always-on
-Python system on a Linux server that trades Alpaca's paper (simulated) accounts and
-reports everything to Discord, engineered with the guardrails you'd want if every
-order were real.
-
-- **Can't go live by accident**: paper trading is enforced in code, and the build fails if a live address ever appears
-- **Big red button**: a kill switch and pause that survive restarts and fail safe
-- **Never double-orders**: a request budget and retry logic that will never resend an order
-- **Reads the market's calendar**: holidays, 1 p.m. early closes, and daylight-saving switches
-- **Watches itself**: Discord health alerts, versioned SQLite storage, and 400+ tests in CI
+system running on its own Linux server, trading simulated money with the guardrails
+you'd want if every order were real. It can't go live by accident, it never places
+the same order twice, and when something goes wrong, it tells me on Discord before
+I even notice.
 
 **Built with:** Python · Alpaca API · Discord · SQLite · GitHub Actions · Linux server
 
 ### 🤖 max-bot: meet Max, the bot that runs the server
-Max is the host of a gaming community on Discord, from the first welcome card to
-the last roast award.
-
-- **Levels that open doors**: a rules gate, welcome cards, and level roles that unlock access
-- **Knows who's playing**: game and voice tracking, squad pings, pop-up rooms, and birthdays
-- **Race-day ready**: live F1 race control, plus Steam and RSS feeds
-- **Talks back**: an opt-in voice mode where Max can listen and speak
-- **Server Wrapped**: roast awards and a Hall of Fame for the community's best moments
+Max is the beating heart of a gaming community on Discord. He greets newcomers,
+knows who's playing what, rounds up your squad, calls the action on F1 race day,
+and hands out Server Wrapped roast awards when it's time to look back.
+Community manager, commentator, and comedian, all in one bot.
 
 **Built with:** Python · discord.py
 
